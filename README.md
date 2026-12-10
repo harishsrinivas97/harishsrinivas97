@@ -18,7 +18,7 @@
 
 ### 🚀 About Me
 
-- 🎓 **B.Tech in Computer Science & Engineering (Data Science)** — Pragati Engineering College *(2022–2026, CGPA: 8.58/10)*
+- 🎓 **B.Tech in Computer Science & Engineering (Data Science)** — Pragati Engineering College *(2022–2026, CGPA: 8.61/10)*
 - 💻 **Python Full Stack Developer Virtual Intern** — AICTE – EduSkills Academy *(Jul 2025 – Sep 2025)*
 - 🧠 Solved **300+ DSA problems** across LeetCode and HackerRank
 - 🎤 Presented a **Chatbot Ticket Booking System** at **IDE Bootcamp Edition 2 Phase 1** (AICTE & MIC at IIM Sambalpur)
