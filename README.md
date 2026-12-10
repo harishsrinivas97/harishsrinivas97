@@ -6,10 +6,10 @@
 
 📍 Markapur, Andhra Pradesh, India &nbsp;|&nbsp; 💼 Open to Software & Data Science Roles
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/<YOUR_LINKEDIN_USERNAME>)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/<YOUR_LEETCODE_USERNAME>)
-[![HackerRank](https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black)](https://www.hackerrank.com/profile/<YOUR_HACKERRANK_USERNAME>)
-[![Credly](https://img.shields.io/badge/Credly-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/<YOUR_CREDLY_USERNAME>)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sivahareeshraja/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/harishsrinivas97)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/rajasivasai)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/usagi__57/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sivahareeshraja29@gmail.com)
 
 </div>
@@ -18,11 +18,10 @@
 
 ### 🚀 About Me
 
-- 🎓 **B.Tech in Computer Science & Engineering (Data Science)** — Pragati Engineering College *(2022–2026, CGPA: 8.61/10)*
+- 🎓 **B.Tech in Computer Science & Engineering (Data Science)** — Pragati Engineering College *(2022–2026, CGPA: 8.58/10)*
 - 💻 **Python Full Stack Developer Virtual Intern** — AICTE – EduSkills Academy *(Jul 2025 – Sep 2025)*
 - 🧠 Solved **300+ DSA problems** across LeetCode and HackerRank
-- 🎤 Presented a **Chatbot Ticket Booking System** at **IDE Bootcamp Edition 2 Phase 1** (AICTE & MIC at IIM Sambalpur)
-- 🔧 Building **full-stack web apps**, **NLP/ML pipelines**, and **database-driven systems**
+- 🔧 Building **real-time P2P web apps**, **NLP/ML pipelines**, and **full-stack database systems**
 
 ---
 
@@ -59,12 +58,12 @@
 
 ### 📌 Featured Projects
 
-| Project | Highlights | Tech Stack |
-| :--- | :--- | :--- |
-| **[Automated Disaster Monitoring Using AI](https://github.com/harishsrinivas97/<REPO_1>)** | Analyzed 10,000+ social posts with NLP, extracted 1,000+ locations via NER, 90%+ sentiment accuracy, 50+ region heatmaps, 20+ languages | Python, NLP, NER, ML |
-| **[Safe-Life Donor Matching App](https://github.com/harishsrinivas97/<REPO_2>)** | Emergency blood donor–recipient matching, authentication, request tracking & SMS alerts via Twilio API | Flask, MySQL, Twilio, Bootstrap |
-| **[GameZone Web Application](https://github.com/harishsrinivas97/<REPO_3>)** | Responsive browser gaming platform featuring 5+ interactive games with DOM state & live scoring | HTML5, CSS3, JavaScript |
-| **[Chatbot Ticket Booking System](https://github.com/harishsrinivas97/<REPO_4>)** | Presented at AICTE & MIC IDE Bootcamp Edition 2 Phase 1 (IIM Sambalpur) | Python, Chatbot / Web |
+| Project | Highlights | Tech Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Watch Together — Real-Time P2P Movie Streaming** | Zero-server-storage P2P movie streaming with WebRTC, synchronized playback, adaptive buffering protection, multi-audio & subtitles, and live room chat | React, Node.js, WebRTC, Socket.IO, FFmpeg, MySQL | [Live Demo](https://watch-together-frontend-gamma.vercel.app/) • [Repo](https://github.com/harishsrinivas97/watch-together) |
+| **Automated Disaster Monitoring Using AI** | Analyzed 10,000+ social posts with NLP, extracted 1,000+ locations via NER, 90%+ sentiment accuracy, 50+ region heatmaps, and 20+ languages | Python, NLP, NER, ML | [Repo](https://github.com/harishsrinivas97/Automated_disaster_monitoring) |
+| **Safe-Life Donor Matching App** | Emergency blood donor–recipient matching, authentication, request tracking & SMS alerts via Twilio API | Flask, MySQL, Twilio, Bootstrap | [Repo](https://github.com/harishsrinivas97/BloodNeed) |
+| **GameZone Web Application** | Responsive browser gaming platform featuring 5+ interactive games with DOM state & live scoring | HTML5, CSS3, JavaScript | [Repo](https://github.com/harishsrinivas97/Game-Zone) |
 
 ---
 
@@ -82,7 +81,11 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=harishsrinivas97&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=harishsrinivas97&layout=compact&theme=tokyonight&hide_border=true)
+[![GitHub Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harishsrinivas97&theme=tokyonight)](https://github.com/harishsrinivas97)
+
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harishsrinivas97&theme=tokyonight)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=harishsrinivas97&theme=tokyonight)
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=harishsrinivas97&theme=tokyonight&hide_border=true)](https://git.io/streak-stats)
 
 </div>
